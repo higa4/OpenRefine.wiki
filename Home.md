@@ -1,10 +1,8 @@
-*Welcome to the OpenRefine wiki\!*（これは[本家ウィキ](https://github.com/OpenRefine/OpenRefine/wiki)を2021/1/16にフォークして日本語化したものです）
+*OpenRefineウィキへようこそ\!*（これは[本家ウィキ](https://github.com/OpenRefine/OpenRefine/wiki)を2021/1/16にフォークして日本語化したものです）
 
 ### このウィキの検索
 
-by typing in the Search box in black bar above and then clicking on the
-menu that pops up on the left and selecting "Wikis"(instead of the
-default "Code").
+上にある黒いバー内の検索ボックス上で文字を入力して左にポップアップ表示されるメニューをクリックして"Wikis"を(デフォルトの"Code"の代わりに)選びます。
 
 ### 初めての方へ
 
@@ -38,17 +36,17 @@ default "Code").
   - [[Understand how to upgrade|Back Up OpenRefine Data]] from
     Google Refine 2.0 to Google Refine 2.1
 
-### Contributing
+### 貢献する
 
   - [[Contributing|Documentation For Developers\#contributing]]
   - [[Translate OpenRefine in your language|Translate OpenRefine]]
 
-### If You Are a Developer, see
+### 開発者はこちらもどうぞ
 
   - [[Documentation For Developers]]
   - [Developer MailingList](http://groups.google.com/group/openrefine-dev/)
 
-### Sponsorship
+### スポンサーシップ
   - OpenRefine is [currently funded Chan Zuckerberg Initiative (CZI)](http://openrefine.org/blog/2019/11/14/czi-eoss.html)
   - OpenRefine was funded in 2018 by [Google News Initiative](https://newsinitiative.withgoogle.com)
 
