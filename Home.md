@@ -21,11 +21,11 @@ default "Code").
   - [[General Refine Expression Language\(GREL\) Reference|Documentation-For-Users\#reference]]
   - [[Common Use Case Examples]]
 
-### Get help:
+### ヘルプ:
 
   - [[FAQ]] Having TROUBLE? Check our Frequently Asked Questions
   - [[External Tutorials|External Resources]] in english, spanish, german, french and japanese
-  - [[Recipes]] where folks might have solved a similar problem as yours
+  - [[レシピ集]] あなたと同じ問題を他の人が解決しているかもしれません
   - [Mailing List](https://groups.google.com/group/openrefine/)
   - [Chat on Gitter](https://gitter.im/OpenRefine/OpenRefine)
   - [[File bugs and feature requests here|issues]]
