@@ -1,4 +1,4 @@
-*Welcome to the OpenRefine wiki\!*
+*Welcome to the OpenRefine wiki\!*（これは[本家ウィキ](https://github.com/OpenRefine/OpenRefine/wiki)を2021/1/16にフォークして日本語化したものです）
 
 ### このウィキの検索
 
