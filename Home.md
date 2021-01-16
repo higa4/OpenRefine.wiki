@@ -1,19 +1,18 @@
 *Welcome to the OpenRefine wiki\!*
 
-### Search this Wiki
+### このウィキの検索
 
 by typing in the Search box in black bar above and then clicking on the
 menu that pops up on the left and selecting "Wikis"(instead of the
 default "Code").
 
-### Here for the First Time?
+### 初めての方へ
 
-  - Watch [[Screencasts]] to understand what's
-    possible with OpenRefine
+  - OpenRefineで何が出来るか知りたい場合は[[Screencasts]]をご視聴ください
   - [[What People Say]]
-  - [live on Twitter](https://twitter.com/search?q=OpenRefine)
+  - [Twitter上のつぶやき](https://twitter.com/search?q=OpenRefine)
 
-### Get started:
+### 始めよう:
 
   - [[Installation Instructions]]
   - [[Preferences]]
